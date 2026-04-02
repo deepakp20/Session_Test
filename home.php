@@ -32,7 +32,7 @@ $result=$conn->query("select * from product");
                 class="navbar navbar-expand-sm navbar-light bg-light"
             >
                 <div class="container">
-                    <a class="navbar-brand" href="#"><h1>Hello <?php echo $_SESSION["name"];?></h1></a>
+                    <a class="navbar-brand" href="#"><h1>Hello <?php echo $_SESSION["name"]?></h1></a>
                     <button
                         class="navbar-toggler d-lg-none"
                         type="button"
